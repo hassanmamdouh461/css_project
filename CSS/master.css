@@ -1,0 +1,41 @@
+
+
+
+
+
+* {
+   box-sizing: border-box;
+}
+
+.flex {
+   background-color: #eee;
+   width: 800px;
+   height: 100px;
+   padding: 20px;
+   margin: 20px auto;
+   display: inline-flex;
+   /* justify-content: space-between; */
+   /* align-items: center; */
+}
+
+.flex div {
+   background-color: #f00;
+   color: white;
+   width: 80px;
+   text-align: center;
+   padding: 20px;
+   margin-right: 5px;
+   flex: 1 200px; /* flex-grow | flex-shrink | flex-basis */
+} 
+
+.hassan {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: white;
+    margin-left: 20px; /* إضافة هامش من اليسار */
+}
